@@ -19,9 +19,9 @@ jobs:
     env:
       # ---- Edit these 5 lines in this file ----
       SHAPE: "VM.Standard.A1.Flex"      # use VM.Standard.E2.1.Micro for the small AMD one
-      OCPUS: "2"                        # ARM only: try 1 or 2 first (max free is 4)
-      MEMORY_GB: "12"                   # ARM only: 6 GB per OCPU (max free is 24)
-      AVAILABILITY_DOMAIN: "PASTE_HERE" # e.g. AbCd:AP-MUMBAI-1-AD-1
+      OCPUS: "1"                        # ARM only: try 1 or 2 first (max free is 4)
+      MEMORY_GB: "6"                   # ARM only: 6 GB per OCPU (max free is 24)
+      AVAILABILITY_DOMAIN: "iKuS:AP-MUMBAI-1-AD-1" # e.g. AbCd:AP-MUMBAI-1-AD-1
       WAIT_SECONDS: "60"
       # ---- These come from GitHub Secrets (do not type them here) ----
       OCI_USER_OCID: ${{ secrets.OCI_USER_OCID }}
