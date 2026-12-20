@@ -102,7 +102,7 @@ jobs:
               echo "No capacity yet. Retrying in ${WAIT_SECONDS}s..."
             else
               echo "Different error:"
-              echo "$OUT" | grep -E '"(code|message)"'
+              echo "$OUT"
               notify "OCI GitHub script STOPPED because of an error. Open the Actions tab to see it."
               exit 1
             fi
