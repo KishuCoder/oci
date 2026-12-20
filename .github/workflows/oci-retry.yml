@@ -54,6 +54,11 @@ jobs:
           EOF
           printf '%s\n' "$SSH_PUBLIC_KEY" > ~/ssh_key.pub
 
+      - name: Test OCI login
+        run: |
+          echo "Checking that the OCI login works..."
+          oci iam region list --output table 2>&1 | head -n 15
+
       - name: Keep trying to create the instance
         run: |
           set +e
